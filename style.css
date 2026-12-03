@@ -249,3 +249,12 @@
     .film-screen { padding: 90px 0 48px; }
     .film-close { top: 14px; right: 14px; }
   }
+
+/* venues */
+.venue-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px;margin-top:32px}
+.venue-card{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.15);color:#222}
+.venue-card img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
+.venue-body{padding:16px 18px 20px}
+.venue-body h3{font-family:'Oswald',sans-serif;font-size:1.4rem;margin:0 0 4px;text-transform:uppercase}
+.venue-addr{font-weight:600;color:#B51C87;margin:0 0 8px}
+.venue-body p{margin:0 0 6px}
